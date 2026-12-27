@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="125" viewBox="0 0 1000 125">
+<defs><linearGradient id="g"><stop stop-color="#62E6D5"/><stop offset="1" stop-color="#9B8CFF"/></linearGradient><linearGradient id="b" x2="1" y2="1"><stop stop-color="#0B1224"/><stop offset="1" stop-color="#211A43"/></linearGradient></defs>
+<rect width="1000" height="125" rx="16" fill="url(#b)"/>
+<path d="M0 2H1000" stroke="url(#g)" stroke-width="3"/>
+<text x="500" y="58" fill="#F5F7FF" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700">Thanks for stopping by ✦</text>
+<text x="500" y="87" fill="#AAB8D4" text-anchor="middle" font-family="monospace" font-size="13">KEEP LEARNING  ·  KEEP BUILDING  ·  KEEP EXPLORING</text>
+</svg>
