@@ -1,68 +1,35 @@
-<div align="center">
+<img src="assets/hero.svg" width="100%" alt="Viveka S, AI and software developer. I build software that notices problems early."/>
 
-<img src="assets/hero.svg" width="100%" alt="Viveka S — AI and Software Developer"/>
+<p align="center">
+<a href="https://www.linkedin.com/in/viveka-s-6439b9323/">LinkedIn</a> &nbsp;&nbsp;
+<a href="https://leetcode.com/u/Vivee_06/">LeetCode</a> &nbsp;&nbsp;
+<a href="mailto:viveka2706@gmail.com">viveka2706@gmail.com</a>
+</p>
 
+I’m an Integrated M.Sc. Software Systems student at Coimbatore Institute of Technology. I like turning real problems into working software, mostly with machine learning, LLMs, RAG and multi-agent systems.
+
+## Projects
+
+Select a card to open its code.
+
+<p align="center">
+<a href="https://github.com/Viveka-2706/my-coding-agent"><img src="assets/agent.svg" width="49%" alt="My Coding Agent"/></a>
+<a href="https://github.com/Viveka-2706/ColdGuard_AI"><img src="assets/coldchain.svg" width="49%" alt="ColdGuard"/></a>
+</p>
+<p align="center">
+<a href="https://github.com/Viveka-2706/INNOVISON"><img src="assets/safeplay.svg" width="49%" alt="SafePlay AI"/></a>
+<a href="https://github.com/Viveka-2706/AI_based_drowsiness_detection"><img src="assets/fatigue.svg" width="49%" alt="Driver fatigue alert"/></a>
+</p>
+<p align="center">
+<a href="https://github.com/Viveka-2706/FirstFurrow"><img src="assets/firstfurrow.svg" width="49%" alt="First Furrow"/></a>
+<a href="https://github.com/Viveka-2706/Elevator-Control-System"><img src="assets/elevator.svg" width="49%" alt="Elevator control"/></a>
+</p>
+
+<details>
+<summary><b>Read more about each project</b></summary>
 <br/>
 
-<a href="https://github.com/Viveka-2706">
-  <img src="https://komarev.com/ghpvc/?username=Viveka-2706&style=flat-square&color=65D6CE&label=PROFILE+VIEWS" alt="Profile views"/>
-</a>
-&nbsp;
-<a href="https://github.com/Viveka-2706?tab=followers">
-  <img src="https://img.shields.io/github/followers/Viveka-2706?style=flat-square&color=8B7CFF&label=FOLLOWERS" alt="GitHub followers"/>
-</a>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/viveka-s-6439b9323/">LinkedIn</a>
-&nbsp;·&nbsp;
-<a href="https://leetcode.com/u/Vivee_06/">LeetCode</a>
-&nbsp;·&nbsp;
-<a href="mailto:viveka2706@gmail.com">Email</a>
-
-</div>
-
----
-
-<img src="assets/about.svg" width="100%" alt="About me"/>
-
-I'm an **Integrated M.Sc. Software Systems student at Coimbatore Institute of Technology**, interested in building practical software and AI-powered applications.
-
-- Exploring **Artificial Intelligence, Machine Learning and Generative AI**
-- Working with **LLMs, RAG pipelines and multi-agent systems**
-- Interested in full-stack development and intelligent applications
-- Enjoy turning real-world problems into working software
-
----
-
-<img src="assets/focus.svg" width="100%" alt="Areas of interest"/>
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>◈ Artificial Intelligence</h3>
-      Machine Learning<br/>Predictive Modeling<br/>Anomaly Detection
-    </td>
-    <td align="center" width="33%">
-      <h3>⌘ Generative AI</h3>
-      LLMs<br/>RAG<br/>Multi-Agent Systems
-    </td>
-    <td align="center" width="33%">
-      <h3>▤ Software Development</h3>
-      Python & Java<br/>Full-Stack Applications<br/>API Development
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-<img src="assets/projects.svg" width="100%" alt="Selected projects"/>
-
-<details open>
+<details>
 <summary><b>01 · My Coding Agent</b> — AI-powered development assistant</summary>
 <br/>
 
@@ -149,71 +116,22 @@ An elevator simulation integrating 8086 assembly logic with a Java Swing GUI.
 <a href="https://github.com/Viveka-2706/Elevator-Control-System">↗ View repository</a>
 </details>
 
----
+</details>
 
-<img src="assets/stack.svg" width="100%" alt="Technology stack"/>
+## Experience
 
-<div align="center">
+**Full-stack web development intern, Learnlike EdTech** (May to September 2026)  
+Built a training management platform for administrators, trainers and students, covering delivery, monitoring, evaluation and outcomes.
 
-**Languages**
+**Software development intern, LLS Private Limited** (January to June 2026)  
+Worked on web apps for user management, workflow automation and data management.
 
-<img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" alt="Python Java C"/>
+## What I work with
 
-**AI, ML & Frameworks**
-
-<img src="https://skillicons.dev/icons?i=fastapi,react,opencv,sklearn,numpy&theme=dark" alt="FastAPI React OpenCV Scikit-learn NumPy"/>
-
-**Web & Databases**
-
-<img src="https://skillicons.dev/icons?i=html,css,javascript,mysql,mongodb,sqlite&theme=dark" alt="Web and database technologies"/>
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio&theme=dark" alt="Development tools"/>
-
-<br/>
-
-`Pandas` &nbsp; `ChromaDB` &nbsp; `LLMs` &nbsp; `RAG` &nbsp; `Prompt Engineering`
-
-</div>
-
----
-
-<img src="assets/experience.svg" width="100%" alt="Experience"/>
-
-**Full-Stack Web Development Intern · Learnlike EdTech**  
-`May 2026 – September 2026`
-
-- Developed a training management platform connecting administrators, trainers and students.
-- Contributed to training delivery, monitoring, evaluation and outcome tracking.
-
-**Software Development Intern · LLS Private Limited**  
-`January 2026 – June 2026`
-
-- Developed and contributed to web-based applications.
-- Worked on user management, workflow automation and data management.
-
----
-
-<img src="assets/connect.svg" width="100%" alt="Connect with me"/>
-
-<div align="center">
-
-<a href="https://github.com/Viveka-2706">
-  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/viveka-s-6439b9323/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://leetcode.com/u/Vivee_06/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
-<a href="mailto:viveka2706@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<br/><br/>
-
-<img src="assets/footer.svg" width="100%" alt="Thanks for visiting"/>
-
-</div>
+| Area | Tools |
+|---|---|
+| Languages | Python, Java, C, JavaScript |
+| AI and ML | Scikit-learn, OpenCV, NumPy, Pandas, ChromaDB, LLMs, RAG, prompt engineering |
+| Web | FastAPI, React, HTML, CSS |
+| Databases | MySQL, MongoDB, SQLite |
+| Tools | Git, GitHub, VS Code, Android Studio |

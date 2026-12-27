@@ -6,7 +6,7 @@
 3. Commit the changes to the repository's default branch.
 4. Open https://github.com/Viveka-2706 to view the profile.
 
-The README uses custom animated SVG assets stored in `assets/`.
+The README uses custom SVG images stored in `assets/`.
 Do not upload only README.md: the local SVG files are required for the banners.
 
 ## Personal links included
