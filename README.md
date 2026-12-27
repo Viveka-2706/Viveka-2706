@@ -1,137 +1,93 @@
-<img src="assets/hero.svg" width="100%" alt="Viveka S, AI and software developer. I build software that notices problems early."/>
+<div align="center">
 
-<p align="center">
-<a href="https://www.linkedin.com/in/viveka-s-6439b9323/">LinkedIn</a> &nbsp;&nbsp;
-<a href="https://leetcode.com/u/Vivee_06/">LeetCode</a> &nbsp;&nbsp;
-<a href="mailto:viveka2706@gmail.com">viveka2706@gmail.com</a>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:9333EA,100:0EA5A4&height=230&section=header&text=Viveka%20S&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Software%20Systems%20%7C%20Coimbatore%20Institute%20of%20Technology&descSize=18&descAlignY=60&animation=fadeIn" alt=""/>
 
-I’m an Integrated M.Sc. Software Systems student at Coimbatore Institute of Technology. I like turning real problems into working software, mostly with machine learning, LLMs, RAG and multi-agent systems.
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&pause=1200&color=7C3AED&center=true&vCenter=true&width=700&height=60&lines=AI%20and%20software%20developer;I%20build%20multi-agent%20and%20RAG%20systems;I%20turn%20real%20problems%20into%20working%20software" alt="AI and software developer. I build multi-agent and RAG systems. I turn real problems into working software"/>
 
-## Projects
+<a href="https://www.linkedin.com/in/viveka-s-6439b9323/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://leetcode.com/u/Vivee_06/"><img src="https://img.shields.io/badge/LeetCode-F59E0B?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a> <a href="mailto:viveka2706@gmail.com"><img src="https://img.shields.io/badge/Email-E11D48?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-Select a card to open its code.
+</div>
 
-<p align="center">
-<a href="https://github.com/Viveka-2706/my-coding-agent"><img src="assets/agent.svg" width="49%" alt="My Coding Agent"/></a>
-<a href="https://github.com/Viveka-2706/ColdGuard_AI"><img src="assets/coldchain.svg" width="49%" alt="ColdGuard"/></a>
-</p>
-<p align="center">
-<a href="https://github.com/Viveka-2706/INNOVISON"><img src="assets/safeplay.svg" width="49%" alt="SafePlay AI"/></a>
-<a href="https://github.com/Viveka-2706/AI_based_drowsiness_detection"><img src="assets/fatigue.svg" width="49%" alt="Driver fatigue alert"/></a>
-</p>
-<p align="center">
-<a href="https://github.com/Viveka-2706/FirstFurrow"><img src="assets/firstfurrow.svg" width="49%" alt="First Furrow"/></a>
-<a href="https://github.com/Viveka-2706/Elevator-Control-System"><img src="assets/elevator.svg" width="49%" alt="Elevator control"/></a>
-</p>
+## 👩‍💻 About me
 
-<details>
-<summary><b>Read more about each project</b></summary>
-<br/>
+I’m an Integrated M.Sc. Software Systems student at Coimbatore Institute of Technology.
 
-<details>
-<summary><b>01 · My Coding Agent</b> — AI-powered development assistant</summary>
-<br/>
+- 🧠 Exploring **AI, machine learning and generative AI**
+- 🔗 Working with **LLMs, RAG pipelines and multi-agent systems**
+- 🛠️ Building **full-stack apps** that solve real problems
 
-An AI coding agent that executes natural-language coding tasks within a project workspace.
+## 🚀 Featured projects
 
-- Executes file operations and code-related tasks through tool calling.
-- Supports code execution and code review through a reviewer agent.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🤖 My Coding Agent</h3>
+<p>Runs coding tasks described in plain English, with a reviewer agent that checks the code.</p>
+<p><img src="https://img.shields.io/badge/Python-4F46E5?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/FastAPI-4F46E5?style=flat-square" alt="FastAPI"/> <img src="https://img.shields.io/badge/React-4F46E5?style=flat-square" alt="React"/> <img src="https://img.shields.io/badge/Groq-4F46E5?style=flat-square" alt="Groq"/></p>
+<p><a href="https://github.com/Viveka-2706/my-coding-agent"><b>View code →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>❄️ ColdGuard</h3>
+<p>Watches shipments, spots anomalies, predicts cold-chain risk and suggests fixes.</p>
+<p><img src="https://img.shields.io/badge/Python-0284C7?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/Random%20Forest-0284C7?style=flat-square" alt="Random Forest"/> <img src="https://img.shields.io/badge/React-0284C7?style=flat-square" alt="React"/> <img src="https://img.shields.io/badge/MySQL-0284C7?style=flat-square" alt="MySQL"/></p>
+<p><a href="https://github.com/Viveka-2706/ColdGuard_AI"><b>View code →</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🧸 SafePlay AI</h3>
+<p>Inspects toys for choking, sharp-edge, battery and noise hazards by child age.</p>
+<p><img src="https://img.shields.io/badge/OpenCV-DB2777?style=flat-square" alt="OpenCV"/> <img src="https://img.shields.io/badge/ChromaDB-DB2777?style=flat-square" alt="ChromaDB"/> <img src="https://img.shields.io/badge/FastAPI-DB2777?style=flat-square" alt="FastAPI"/> <img src="https://img.shields.io/badge/Groq-DB2777?style=flat-square" alt="Groq"/></p>
+<p><a href="https://github.com/Viveka-2706/INNOVISON"><b>View code →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🚗 Driver Fatigue Alert</h3>
+<p>Tracks eyes, blinks, yawns and head movement on webcam and raises alerts.</p>
+<p><img src="https://img.shields.io/badge/OpenCV-EA580C?style=flat-square" alt="OpenCV"/> <img src="https://img.shields.io/badge/Scikit--learn-EA580C?style=flat-square" alt="Scikit-learn"/> <img src="https://img.shields.io/badge/React-EA580C?style=flat-square" alt="React"/></p>
+<p><a href="https://github.com/Viveka-2706/AI_based_drowsiness_detection"><b>View code →</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🌱 First Furrow</h3>
+<p>Recommends crops by soil, region, season and budget, with cost and profit.</p>
+<p><img src="https://img.shields.io/badge/React-059669?style=flat-square" alt="React"/> <img src="https://img.shields.io/badge/JavaScript-059669?style=flat-square" alt="JavaScript"/> <img src="https://img.shields.io/badge/MySQL-059669?style=flat-square" alt="MySQL"/></p>
+<p><a href="https://github.com/Viveka-2706/FirstFurrow"><b>View code →</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🛗 Elevator Control</h3>
+<p>8086 Assembly lift logic using the SCAN algorithm, with a Java Swing screen.</p>
+<p><img src="https://img.shields.io/badge/Assembly-7C3AED?style=flat-square" alt="Assembly"/> <img src="https://img.shields.io/badge/Java-7C3AED?style=flat-square" alt="Java"/> <img src="https://img.shields.io/badge/DOSBox-7C3AED?style=flat-square" alt="DOSBox"/></p>
+<p><a href="https://github.com/Viveka-2706/Elevator-Control-System"><b>View code →</b></a></p>
+</td>
+</tr>
+</table>
 
-**Built with:** `Python` `FastAPI` `React.js` `Groq LLM` `WebSocket` `Git`
+## 🧰 Tech stack
 
-<a href="https://github.com/Viveka-2706/my-coding-agent">↗ View repository</a>
-</details>
+<div align="center">
 
-<details>
-<summary><b>02 · Cold Chain Monitoring & Risk Prediction</b> — Cold-chain intelligence</summary>
-<br/>
+<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,react,fastapi&theme=light&perline=8" alt="python, java, c, js, html, css, react, fastapi"/><br/>
+<img src="https://skillicons.dev/icons?i=opencv,sklearn,mysql,mongodb,sqlite,git,github,vscode&theme=light&perline=8" alt="opencv, sklearn, mysql, mongodb, sqlite, git, github, vscode"/>
 
-A real-time monitoring system designed to identify shipment anomalies and predict cold-chain risks.
+</div>
 
-- Monitors shipment conditions and detects anomalies.
-- Uses machine learning for shipment risk prediction.
-- Provides agentic AI recommendations for corrective action.
+## 💼 Experience
 
-**Built with:** `Python` `FastAPI` `Random Forest` `React.js` `WebSocket` `MySQL` `IoT`
+| Role | Company | When | What I did |
+|---|---|---|---|
+| Full-stack web development intern | **Learnlike EdTech** | May – Sep 2026 | Training platform for admins, trainers and students |
+| Software development intern | **LLS Private Limited** | Jan – Jun 2026 | User management, workflow automation and data management |
 
-<a href="https://github.com/Viveka-2706/ColdGuard_AI">↗ View repository</a>
-</details>
+## 📊 GitHub activity
 
-<details>
-<summary><b>03 · SafePlay AI</b> — Multi-agent toy safety inspector</summary>
-<br/>
+<div align="center">
 
-A multi-agent RAG system combining computer vision and LLMs for toy safety inspection.
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Viveka-2706&theme=default" width="100%" alt="Contribution summary"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Viveka-2706&theme=default" width="32%" alt="Repositories by language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Viveka-2706&theme=default" width="32%" alt="GitHub stats"/>
+<img src="https://streak-stats.demolab.com?user=Viveka-2706&theme=default" width="34%" alt="Contribution streak"/>
 
-- Identifies potential choking, sharp-edge, battery and noise hazards.
-- Assesses potential hazards based on the child's age.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:9333EA,100:0EA5A4&height=120&section=footer" alt=""/>
 
-**Built with:** `Python` `FastAPI` `OpenCV` `ChromaDB` `Groq LLM API` `React.js`
-
-<a href="https://github.com/Viveka-2706/INNOVISON">↗ View repository</a>
-</details>
-
-<details>
-<summary><b>04 · AI-Based Driver Fatigue & Drowsiness Prediction</b> — Real-time driver monitoring</summary>
-<br/>
-
-A webcam-based system that monitors facial cues to detect driver fatigue and provide alerts.
-
-- Monitors eye closure, blinking, yawning and head movement.
-- Uses machine learning for fatigue prediction.
-
-**Built with:** `Python` `OpenCV` `Scikit-learn` `NumPy` `Pandas` `React.js`
-
-<a href="https://github.com/Viveka-2706/AI_based_drowsiness_detection">↗ View repository</a>
-</details>
-
-<details>
-<summary><b>05 · First Furrow</b> — Data-driven crop planning</summary>
-<br/>
-
-A crop planning application that analyzes agricultural factors to support informed crop selection.
-
-- Recommends suitable crops based on soil, region, season and budget.
-- Analyzes crop cost, water requirements, ROI and profit.
-- Provides an interactive crop-planning dashboard.
-
-**Built with:** `React` `MySQL` `JavaScript`
-
-<a href="https://github.com/Viveka-2706/FirstFurrow">↗ View repository</a>
-</details>
-
-<details>
-<summary><b>06 · Elevator Control System</b> — 8086 and Java simulation</summary>
-<br/>
-
-An elevator simulation integrating 8086 assembly logic with a Java Swing GUI.
-
-- Implements floor requests and elevator movement using the SCAN algorithm.
-- Includes direction control, door operation and status updates.
-- Uses file-based communication between Assembly and Java.
-
-**Built with:** `8086 Assembly` `Java Swing` `DOSBox`
-
-<a href="https://github.com/Viveka-2706/Elevator-Control-System">↗ View repository</a>
-</details>
-
-</details>
-
-## Experience
-
-**Full-stack web development intern, Learnlike EdTech** (May to September 2026)  
-Built a training management platform for administrators, trainers and students, covering delivery, monitoring, evaluation and outcomes.
-
-**Software development intern, LLS Private Limited** (January to June 2026)  
-Worked on web apps for user management, workflow automation and data management.
-
-## What I work with
-
-| Area | Tools |
-|---|---|
-| Languages | Python, Java, C, JavaScript |
-| AI and ML | Scikit-learn, OpenCV, NumPy, Pandas, ChromaDB, LLMs, RAG, prompt engineering |
-| Web | FastAPI, React, HTML, CSS |
-| Databases | MySQL, MongoDB, SQLite |
-| Tools | Git, GitHub, VS Code, Android Studio |
+</div>
