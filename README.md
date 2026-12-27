@@ -1,12 +1,12 @@
 <div align="center">
 
-<picture><img src="v8-hello.svg" width="640" alt="Hi, I’m Viveka S. Software Systems student and builder, exploring AI, machine learning and agents."></picture>
+<picture><img src="v9-hello.svg" width="640" alt="Hi, I’m Viveka S. Software Systems student and builder, exploring AI, machine learning and agents."></picture>
 
-<picture><img src="v8-about.svg" width="640" alt="Integrated M.Sc. Software Systems at Coimbatore Institute of Technology. Full-stack web development intern at Learnlike EdTech, May to September 2026. Software development intern at LLS Private Limited, January to June 2026."></picture>
+<picture><img src="v9-about.svg" width="640" alt="Integrated M.Sc. Software Systems at Coimbatore Institute of Technology. Full-stack web development intern at Learnlike EdTech, May to September 2026. Software development intern at LLS Private Limited, January to June 2026."></picture>
 
-<picture><img src="v8-areas.svg" width="640" alt="Areas of interest: AI and ML, Generative AI, full-stack development, software development in Python and Java"></picture>
+<picture><img src="v9-areas.svg" width="640" alt="Areas of interest: AI and ML, Generative AI, full-stack development, software development in Python and Java"></picture>
 
-<picture><img src="v8-projects.svg" width="640" alt="Projects"></picture>
+<picture><img src="v9-projects.svg" width="640" alt="Projects"></picture>
 
 </div>
 
@@ -66,9 +66,9 @@
 
 <div align="center">
 
-<picture><img src="v8-stack.svg" width="640" alt="Toolkit: Python, Java, C, JavaScript, FastAPI, React.js, HTML, CSS, OpenCV, Scikit-learn, NumPy, Pandas, MySQL, MongoDB, SQLite, ChromaDB, Git, GitHub, VS Code, RAG"></picture>
+<picture><img src="v9-stack.svg" width="640" alt="Toolkit: Python, Java, C, JavaScript, FastAPI, React.js, HTML, CSS, OpenCV, Scikit-learn, NumPy, Pandas, MySQL, MongoDB, SQLite, ChromaDB, Git, GitHub, VS Code, RAG"></picture>
 
-<picture><img src="v8-closing.svg" width="640" alt="Thank you for visiting. Open to connecting and collaborating."></picture>
+<picture><img src="v9-closing.svg" width="640" alt="Thank you for visiting. Open to connecting and collaborating."></picture>
 
 <p>
   <a href="https://www.linkedin.com/in/viveka-s-6439b9323/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
